@@ -1,5 +1,8 @@
 # Sales Performance Dashboard
 
+## Live Demo
+[Open Sales Performance Dashboard](https://guliyevaa.shinyapps.io/Superstore_Project/)
+
 ## Project Overview
 This project is an interactive Sales Performance Dashboard developed using R and Shiny. It provides insights into sales, profit, and order performance through interactive filters and visualizations.
 
